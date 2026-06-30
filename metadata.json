@@ -1,0 +1,6 @@
+{
+  "name": "Tanzania Legal Rights Assistant",
+  "description": "A hybrid RAG and web-search grounded legal chatbot specializing in Tanzanian laws, human rights, and legal advice, with real-time accuracy and faithfulness evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
